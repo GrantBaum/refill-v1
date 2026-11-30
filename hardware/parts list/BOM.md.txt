@@ -1,0 +1,92 @@
+# Parts list, rev C
+
+Everything it takes to build the refill Snare Roll FX. Refs match the PCB silkscreen and [the wiring diagram](wiring/esp32_wiring_revC.svg).
+
+Status: **have** = you own it. **ordered** = on the way. **buy** = still need it. **print** = 3D print it.
+
+## Still to get
+
+- [I2C backpack for the LCD, only if yours has none](https://www.amazon.com/dp/B0G5N8NWTY) (buy if needed)
+- Double-sided foam tape (holds the DAC) (buy if needed)
+- [Dupont jumpers 20 cm (M-F, F-F, M-M) + 3 breadboards](https://www.amazon.com/dp/B0BZ3MW7BZ) (buy)
+
+
+## Brains and modules
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+| U1 | Freenove ESP32 WROOM-32E | 1 (2-pack) | ordered | Amazon |
+| J6 | PCM5102A I2S DAC board | 1 | ordered | Amazon |
+| J7 | 16x4 LCD with I2C backpack | 1 | have | already owned |
+| J8 | 8-digit display module | 1 | have | already owned |
+|  | I2C backpack for the LCD, only if yours has none | 0 or 1 | buy if needed | [DIYables 5-pack](https://www.amazon.com/dp/B0G5N8NWTY) |
+|  | Main PCB, rev C, 100 x 75 mm | 1 (5 made) | ordered | PCBWay |
+
+## On the PCB
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+| U2 | 74HC595 shift register | 1 | have | Elegoo kit |
+| Q1-Q5 | 2N7000 MOSFET | 5 | ordered | [20-pack](https://www.amazon.com/dp/B0BJQ92VNT) |
+| R1-R8 | 330 ohm resistor | 8 | have | Elegoo kit |
+| R9-R18 | 5.1k resistor (marked 5K1) | 10 | have | Elegoo kit |
+| R19-R26 | 10k resistor | 8 | have | Elegoo kit |
+| C1 | 100 uF electrolytic cap | 1 | have | Elegoo kit |
+| C2-C6 | 100 nF ceramic cap (marked 104) | 5 | have | Elegoo kit |
+| U1 socket | Female header, 1x20 | 2 | ordered | [Hxchen](https://www.amazon.com/dp/B081PSJ758) |
+| J1-J9 | Male header pins | about 45 | ordered | [40-pin strips](https://www.amazon.com/dp/B0817JG3XN) |
+| JP1 JP2 JP16-JP20 | Solder jumpers | - | have | a blob of solder |
+
+## Panel parts
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+| PADS | MX switch, Gateron Oil King V2, 5-pin | 4 (36-pack) | ordered | [Gateron](https://us.amazon.com/Gateron-Linear-Switches-Mechanical-Keyboard/dp/B0BHD8BBTG) |
+| PADS | Keycap, DSA 1u MX | 4 (24-pack) | ordered | [Mechkeeb](https://www.amazon.com/dp/B0BWDTBF1L) |
+| TEMPO | EC11 encoder with push switch | 1 | ordered | [WayinTop](https://www.amazon.com/dp/B08728K3YB) |
+| FILTER VOLUME | B10K pot, panel mount, with nut | 2 | ordered | [BOJACK 10 sets](https://www.amazon.com/dp/B07ZBCKZRQ) |
+| TEMPO | Knob, 38 x 20 mm, set screw | 1 | ordered | [Szliyands](https://www.amazon.com/clp/B099PFN658) |
+| FILTER VOLUME | Knob, 25 mm, set screw, black | 2 (2-pack) | ordered | [KAISH](https://www.amazon.com/dp/B0B314CKMD) |
+| LEDS | 5 mm LED | 8 | have | Elegoo kit |
+| OUT | RCA panel coupler | 2 | ordered | [PENGLIN](https://www.amazon.com/dp/B0F9W13SWP) |
+| OUT | 3.5 mm to 2 RCA cable, 6 in | 1 | ordered | [CableWholesale](https://www.amazon.com/dp/B000I963XQ) |
+
+## Case
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+|  | Printed tray, 220 x 135 mm | 1 | print | about 180 g PLA |
+|  | Printed panel | 1 | print | about 100 g PLA |
+|  | Fit test coupon | 1 | print | a few grams |
+|  | M3 x 6 screw (main board) | 4 | ordered | [M3 kit (check it has this length)](https://www.amazon.com/dp/B0GTW6CF24) |
+|  | M3 x 10 screw (panel corners) | 4 | ordered | [M3 kit (check it has this length)](https://www.amazon.com/dp/B0GTW6CF24) |
+|  | M3 x 8 screw (LCD) | 4 | ordered | [M3 kit (check it has this length)](https://www.amazon.com/dp/B0GTW6CF24) |
+|  | Double-sided foam tape (holds the DAC) | a few cm | buy if needed | any |
+
+## Wires and cables
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+|  | Dupont jumpers 20 cm (M-F, F-F, M-M) + 3 breadboards | 1 bundle | buy | [ELEGOO](https://www.amazon.com/dp/B0BZ3MW7BZ) |
+|  | USB-C cable that does data | 1 | have | check it is not charge-only |
+|  | 5V USB wall charger (for gigs) | 1 | have | any phone charger |
+|  | RCA cable to the Prime 4 | 1 | have | already owned |
+|  | Hookup wire, solder, heat shrink | - | have | already owned |
+
+## Tools
+
+| Ref | Part | Qty | Status | Source |
+|---|---|---|---|---|
+|  | Soldering iron, multimeter | - | have | already owned |
+|  | Flush cutters, wire strippers | - | have | check |
+|  | Small hex key for the knob set screws | 1 | ordered | usually comes with the knobs |
+
+## Count the Elegoo kit before you solder
+
+You need 10 of the 5.1k, 8 of the 10k, 8 of the 330 ohm, 5 of the 104 caps, 1 of the 100 uF, 8 LEDs and the 74HC595. If you breadboard first, pull the parts back out and reuse them on the PCB. If you come up short, resistor and cap assortment packs are cheap.
+
+## Wire prep
+
+- **Panel parts** (pots, encoder, switches, LEDs): use M-F jumpers. Cut off the male end, solder that end to the part and plug the female end onto the PCB header. At 20 cm the panel can open flat.
+- **DAC, LCD and display:** they have pins, so use plain F-F jumpers, label to label.
+- That uses about 24 M-F and 15 F-F. The bundle has 40 of each.
